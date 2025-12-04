@@ -1,4 +1,5 @@
 #!/usr/bin/env python3
+# -*- coding: utf-8 -*-
 """
 Demo Live Server with Fake Google-like Data for showcasing search effectiveness
 Run: python demo_server.py
@@ -7,6 +8,7 @@ Run: python demo_server.py
 import os
 import sys
 import webbrowser
+sys.stdout.reconfigure(encoding='utf-8')
 from pathlib import Path
 from threading import Timer
 
