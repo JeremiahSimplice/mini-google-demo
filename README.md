@@ -2,6 +2,23 @@
 
 A production-ready mini-Google clone with advanced indexing, ranking, and query optimization.
 
+## 🎯 Quick Start - Demo Server
+
+See the search engine in action **instantly**:
+
+```bash
+python demo_server.py
+```
+
+This launches:
+- ✅ 1,000 realistic tech documents (auto-generated)
+- ✅ Beautiful Google-like web interface
+- ✅ BM25 + PageRank ranking
+- ✅ Real-time search suggestions
+- Opens in your browser at `http://localhost:5000`
+
+**For detailed demo info:** See [DEMO_SHOWCASE.md](DEMO_SHOWCASE.md) and [DEMO_GUIDE.md](DEMO_GUIDE.md)
+
 ## Overview
 
 This search engine implements:
@@ -11,6 +28,7 @@ This search engine implements:
 - **Performance**: Sub-100ms query latency, LRU caching, WAND retrieval
 - **Evaluation**: Precision@10, Recall@100, nDCG@10 metrics, latency benchmarking
 - **Web UI**: Interactive search interface with score inspector
+- **Demo Mode**: Fake Google with 1,000 realistic documents
 
 ## Architecture
 

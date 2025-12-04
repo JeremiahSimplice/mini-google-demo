@@ -109,7 +109,8 @@ Examples:
         try:
             engine = SearchEngine()
             from src.crawler import SimpleCrawler
-            docs = SimpleCrawler.generate_sample_corpus(num_docs=doc_count)
+            crawler = SimpleCrawler()
+            docs = crawler.generate_sample_corpus(num_docs=doc_count)
             engine.build_index(docs)
             print(f"✓ Index built successfully!\n")
         except Exception as e:
